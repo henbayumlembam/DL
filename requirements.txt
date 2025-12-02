@@ -1,0 +1,7 @@
+tensorflow>=2.11,<2.17
+matplotlib>=3.5
+seaborn>=0.11
+scikit-learn>=1.0
+pandas>=1.3
+numpy>=1.21
+pillow>=9.0
